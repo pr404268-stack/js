@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Practice Questions</title>
+   <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+   .box {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border: 2px solid black;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        h1 {
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>JavaScript Practice Questions</h1>
+    <!-- Question 1 -->
+    <div class="box">
+        <h2>Question 1: Change Text Color</h2>
+
+        <p id="text1">This is a paragraph.</p>
+
+        <button onclick="changeTextColor()">
+            Change Color
+        </button>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="box">
+        <h2>Question 2: Change Background Color</h2>
+
+        <div id="box2" style="background-color:white; padding:20px;">
+            This is a Div Element.
+        </div>
+        <button onclick="changeBackground()">
+            Change Background
+        </button>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="box">
+        <h2>Question 3: Change Font Size</h2>
+
+        <p id="text3" style="font-size:16px;">
+            This is a Font Size Example.
+        </p>
+
+        <button onclick="changeFontSize()">
+            Increase Font Size
+        </button>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="box">
+        <h2>Question 4: Change Multiple Styles</h2>
+
+        <h2 id="h">Welcome to JavaScript</h2>
+        <button onclick="changeStyles()">
+            Apply Styles
+        </button>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="box">
+        <h2>Question 5: Hide and Show Element</h2>
+
+        <p id="text5">This paragraph can be hidden and shown.</p>
+
+        <button onclick="hideText()">Hide</button>
+
+        <button onclick="showText()">Show</button>
+    </div>
+
+
+    <script>
+
+        // Question 1: Change Text Color
+        function changeTextColor() {
+            document.getElementById("text1").style.color = "blue";
+        }
+
+        // Question 2: Change Background Color
+        function changeBackground() {
+            document.getElementById("box2").style.backgroundColor = "yellow";
+        }
+
+        // Question 3: Change Font Size
+        function changeFontSize() {
+            document.getElementById("text3").style.fontSize = "30px";
+        }
+
+        // Question 4: Change Multiple Styles
+        function changeStyles() {
+            document.getElementById('h').style.padding = "20px";
+            document.getElementById('h').style.textAlign = "center";
+            document.getElementById('h').style.fontSize = "35px";
+            document.getElementById('h').style.backgroundColor = "black";
+            document.getElementById('h').style.color = "white";
+        }
+
+        // Question 5: Hide Element
+        function hideText() {
+            document.getElementById("text5").style.display = "none";
+        }
+
+        // Show Element
+        function showText() {
+            document.getElementById("text5").style.display = "block";
+        }
+
+    </script>
+
+</body>
+</html> 
